@@ -58,6 +58,11 @@ site/
   `paper-*.html` carries the title, authors, abstract, keywords and a schema.org
   `ScholarlyArticle` block; `research.html` links to them. To add a paper, copy an existing
   `paper-*.html`, edit the content, link it from `research.html` and add it to `sitemap.xml`.
+- **Booking and Ivey profile** — the Calendly link (`calendly.com/alu-phd-ivey/30min`) appears
+  on the Home hero, the Home Contact row, the Research "Get in Touch" block and the PhD page.
+  The Ivey research profile (`discover.research.ivey.ca/li-lu`) appears in the Home Contact row,
+  in its own block on the PhD page, and in the Home page's schema.org `sameAs` list so Google
+  ties the two profiles to one person. Teaching is deliberately left without either.
 - **Contact rule** — the email address is shown as plain text everywhere, never as a mailto
   link; LinkedIn is always the live link. The CV is linked from the Home page only.
 - **Accent** — one variable, `--accent`. A warm alternative that suits the paper ground
