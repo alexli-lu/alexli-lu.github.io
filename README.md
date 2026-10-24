@@ -10,7 +10,6 @@ site/
 ├── research.html   Research — lede, works in progress, research experience, toolkit, contact
 ├── teaching.html   Teaching — photo band, lede, syllabus-style course index, photo band
 ├── phd.html        PhD at Ivey — supervisors, doctoral coursework
-├── paper-*.html    One title page per working paper: title, authors, abstract, keywords
 ├── style.css       All styling; design tokens at the top
 ├── profile.jpg     Portrait (circle crop)
 ├── home-hero.jpg   Home band (from Class.HEIC, pre-blurred Gaussian r=10)
@@ -54,10 +53,17 @@ site/
   the original file unmodified. Both are referenced from `.band__media--hero` and
   `.band__media--exam` in `style.css`; the crop is `background-position` and the blur strength
   is the `filter` on `--exam`. If a file is missing the band falls back to a dark gradient.
-- **Papers** — the site shows a title page per paper, not the full draft. Each
-  `paper-*.html` carries the title, authors, abstract, keywords and a schema.org
-  `ScholarlyArticle` block; `research.html` links to them. To add a paper, copy an existing
-  `paper-*.html`, edit the content, link it from `research.html` and add it to `sitemap.xml`.
+- **Papers** — `research.html` lists papers under Under Review (with the journal) and Works in
+  Progress, and names collaborators the same way the CV does. Each title and its "Abstract"
+  link open a one-page PDF in the Google Drive folder "Paper Abstracts". There are no on-site
+  paper pages any more.
+- **Abstract PDFs — standing rule, applies to every paper** — the PDF shows only the title, the
+  abstract and the keywords (JEL codes are fine). It never shows authors, affiliations, email,
+  phone, ORCID or any other contact detail, and its PDF metadata has no author either.
+  Collaborators are named on the website only. Build the page fresh from the abstract text
+  rather than cropping or covering a manuscript page: covered text stays in the file and can
+  be copied out. The Drive file must be shared as "Anyone with the link → Viewer", or
+  visitors hit a sign-in wall.
 - **Booking and Ivey profile** — the Calendly link (`calendly.com/alu-phd-ivey/30min`) appears
   on the Home hero, the Home Contact row, the Research "Get in Touch" block and the PhD page.
   The Ivey research profile (`discover.research.ivey.ca/li-lu`) appears in the Home Contact row,
